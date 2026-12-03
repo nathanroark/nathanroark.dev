@@ -47,15 +47,13 @@ const Projects: Record<string, ProjectGroup> = {
     projects: {
       cosmos: {
         name: "Cosmos",
-        description:
-          "Space knowledge explorer. Browse planets, moons, galaxies, and space missions",
+        description: "Space information exploration website",
         link: "https://cosmos.foo",
         techStack: ["Tanstack Start", "React", "TypeScript", "Tailwind"],
       },
       dataVizDemos: {
         name: "Data Visualization Demos",
-        description:
-          "A small collection of interactive visualizations, each self-contained custom-built, and type-safe",
+        description: "A collection of interactive data visualizations",
         link: "https://data-viz.nathanroark.dev",
         techStack: ["Tanstack Start", "React", "D3", "TypeScript", "Tailwind"],
       },
@@ -78,20 +76,19 @@ const Projects: Record<string, ProjectGroup> = {
     projects: {
       audioVisualizer: {
         name: "Audio Visualizer",
-        description:
-          "Visualize audio input into the browser with various graphs.",
+        description: "Visualize audio input in your browser",
         link: "https://voice.nathanroark.dev",
         techStack: ["React", "TypeScript", "Tailwind"],
       },
       pongWars: {
         name: "Pong Wars",
-        description: "Pong Wars rendered on Canvas.",
+        description: "Pong Wars rendered on Canvas",
         link: "https://github.com/nathanroark/pong-wars",
         techStack: ["Svelte", "TypeScript", "Tailwind"],
       },
       coverflow: {
         name: "Coverflow",
-        description: "Demo site for a smooth coverflow UI.",
+        description: "Demo site for a smooth coverflow UI",
         link: "https://github.com/nathanroark/coverflow",
         techStack: [
           "Next.js",
