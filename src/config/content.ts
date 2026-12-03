@@ -141,8 +141,7 @@ const Projects: Record<string, ProjectGroup> = {
     projects: {
       soraTheme: {
         name: "Sora Theme",
-        description:
-          "Dark VS Code theme ported from my Neovim colorscheme. Ethereal cyan, cool silver, deep OLED blacks.",
+        description: "Dark VS Code theme ported from a Neovim colorscheme",
         link: "https://github.com/nathanroark/sora-theme-vscode",
         techStack: ["VS Code", "JSON"],
       },
