@@ -106,8 +106,7 @@ const Projects: Record<string, ProjectGroup> = {
     projects: {
       signalClassifier: {
         name: "Deep Learning Signal Classifier",
-        description:
-          "Various neural networks for modulation classification constructed, trained, and compared against each other",
+        description: "Various neural networks for signal classification",
         link: "https://github.com/nathanroark/deep-learning-signal-classifier",
         techStack: ["PyTorch", "NumPy", "Python"],
       },
