@@ -51,9 +51,9 @@ const Projects: Record<string, ProjectGroup> = {
         link: "https://cosmos.foo",
         techStack: ["Tanstack Start", "React", "TypeScript", "Tailwind"],
       },
-      dataVizDemos: {
-        name: "Data Visualization Demos",
-        description: "A collection of interactive data visualizations",
+      dataVisualization: {
+        name: "Data Visualization",
+        description: "Collection of interactive data visualizations",
         link: "https://data-viz.nathanroark.dev",
         techStack: ["Tanstack Start", "React", "D3", "TypeScript", "Tailwind"],
       },
